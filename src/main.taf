@@ -1,0 +1,2 @@
+<taf-app:container:ghcr.io/taffish/yak:0.1-r1>
+yak ::*ARGV*::
