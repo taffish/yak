@@ -8,6 +8,10 @@ yak counts k-mers and estimates the accuracy of genome assemblies and sequencing
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
+## What's Included
+
+yak 0.1 reports `0.1-r56` and provides the `yak` command for k-mer counting, quality estimation and trio analyses. Select operations as subcommands such as `yak count`. The tool runs offline with your sequence files and k-mer tables.
+
 ## Installation
 
 New to TAFFISH? [Install TAFFISH](https://github.com/taffish/taffish-docs/blob/main/en/quick-start.en.md#install-taffish) and prepare a supported container backend first.
