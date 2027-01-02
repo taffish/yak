@@ -2,9 +2,14 @@
 
 yak counts k-mers and estimates the accuracy of genome assemblies and sequencing reads.
 
-> If you use TAFFISH in your research, please [cite the TAFFISH paper](https://doi.org/10.1093/bioinformatics/btag825).
+yak is developed by the [yak project](https://github.com/lh3/yak). [TAFFISH](https://taffish.com) maintains this package and its container images.
 
-**TAFFISH Tool** · `yak` · `0.1-r1` · [Upstream](https://github.com/lh3/yak) · [TAFFISH Hub](https://taffish.github.io/en/apps/yak/0.1-r1/)
+> If you find TAFFISH useful in your research, please [cite our paper](https://doi.org/10.1093/bioinformatics/btag825).
+
+**TAFFISH Tool** · `yak` · `0.1-r1`
+
+📖 **Documentation** — Find installation instructions and package help on [TAFFISH Hub](https://taffish.github.io/en/apps/yak/0.1-r1/).\
+📦 **Container images** — Available on [Docker Hub](https://hub.docker.com/r/taffish/yak) and [GHCR](https://github.com/taffish/yak/pkgs/container/yak).
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
